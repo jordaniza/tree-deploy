@@ -1,0 +1,40 @@
+{
+  "deploymentDate": "2026-12-04",
+  "verification": "Addresses matched to successful local Foundry broadcast receipts for DeployDao, PrepareInstallation and DeploySolver; no current permission or pause state asserted.",
+  "katana": {
+    "network": "Katana",
+    "chainId": 747474,
+    "source": "deployments/katana-staging/{dao,installation,solver}.json",
+    "dao": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+    "multisig": "0xD8ecFF1E0f277c7a641dB7278e4dbC043866Cb08",
+    "plugin": "0x86fD1A2a387CF0BBf5a22a00f2Cad77Bb6C43F85",
+    "budget": "0xe7ba934a1935F9f0C5caF1Be47B92e02A2b4B66B",
+    "openFillAction": "0xf320a5eA75793BBF7493a8DA55Ac57f7c7d9f36A",
+    "registry": "0x23432C7b339F12754C45951346Be8c28049f6440",
+    "setup": "0x1568B7497dc08Cc932C60451CAB7356266343382",
+    "solver": "0xf0a265846b0c637fd1e970541D4290BB2F9DF6F7",
+    "transactions": {
+      "createDao": "0x5bdc318b7ed44a6eef6ec7f466b7166801ea11ec3e82418ccf249b9b6c37ee7f",
+      "prepareInstallation": "0x39e37cca5a115631b90adc63758bd68cec0c84cdd5ec10f1903d8296b4d35ac3",
+      "deploySolver": "0xa80a319006743008d4410c28d81e2273010c06b703589c607cdd008c55d7c451"
+    }
+  },
+  "coinage": {
+    "network": "Base",
+    "chainId": 8453,
+    "source": "deployments/coinage-staging/{dao,installation,solver}.json",
+    "dao": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+    "multisig": "0x11e44176d7B0CC1aF777dFf3C9725e3384fdBFe4",
+    "plugin": "0x0b875Eee12479405d5Ef65348A91Bf3E450892fA",
+    "budget": "0xcbe97880CFD3c03766980f3477d3c54B4e38F204",
+    "openFillAction": "0x6434F73618eeefb3BD94A842E2f5470389051f4E",
+    "registry": "0xf8628c320BE87080c842d475eaeAce61827495D5",
+    "setup": "0x6D77A26Aafa1901D8Fd24F74db4d03439eed50F3",
+    "solver": "0x07B6Fa5A718545f554D97004d3B2A01104896D9E",
+    "transactions": {
+      "createDao": "0x6148b228fab4af717a1473ead5fd110bbc2f4deb2e69ac898088a486c7fb363d",
+      "prepareInstallation": "0x8f4413e3acfff0e7258bc5866bfb2acf1d8afadd48189a2aec071a7dba7e7a36",
+      "deploySolver": "0xc6cb5f67b902b513ba111f3748ffa93f82ab92ae9e09de9afd21b822244b701c"
+    }
+  }
+}
