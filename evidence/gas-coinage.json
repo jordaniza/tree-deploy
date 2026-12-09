@@ -1,0 +1,23 @@
+{
+  "authorizeSolver": 579395,
+  "authorizeSolverCalldataBytes": 868,
+  "block": 65950336,
+  "chainId": 8453,
+  "checkpoint": 124325,
+  "componentsAndSetup": 12233601,
+  "dao": 1944749,
+  "demandPerFill": "2426000000000000000000",
+  "deploySolver": 631830,
+  "fill": 847572,
+  "fillCalldataBytes": 2404,
+  "firstStart": 176244,
+  "fundDaoUsdc": 87225,
+  "fundDaoUsdcCalldataBytes": 68,
+  "installAndPause": 2906523,
+  "installAndPauseCalldataBytes": 3620,
+  "pause": 117341,
+  "prepareInstallation": 1506637,
+  "publishRepo": 999206,
+  "restart": 159144,
+  "sync": 142232
+}

@@ -1,0 +1,660 @@
+{
+  "readAt": "2026-12-04T10:44:31.952Z",
+  "sources": [
+    "https://docs.base.org/specifications/transactions/network-fees",
+    "https://docs.katana.network/katana/technical-reference/network-information/"
+  ],
+  "oracle": "0x420000000000000000000000000000000000000F",
+  "componentCreation": {
+    "note": "Data overhead additional to harness CREATE execution and twelve 21000 intrinsic bases. Uses compiled initcode and ABI constructor arguments with all-nonzero placeholder addresses; actual address zeros can reduce gas. Metadata URI matches gas fixture. Add 200 bytes per transaction for serialized envelope/signature upper bound.",
+    "rows": [
+      {
+        "name": "StreamBudget",
+        "initcodeBytes": 4317,
+        "constructorArgumentBytes": 0,
+        "transactionBytesUpperBound": 4517,
+        "calldataGas": 68916
+      },
+      {
+        "name": "BalanceBudget",
+        "initcodeBytes": 1712,
+        "constructorArgumentBytes": 0,
+        "transactionBytesUpperBound": 1912,
+        "calldataGas": 26936
+      },
+      {
+        "name": "OpenFillAction",
+        "initcodeBytes": 4249,
+        "constructorArgumentBytes": 0,
+        "transactionBytesUpperBound": 4449,
+        "calldataGas": 67780
+      },
+      {
+        "name": "MerkleClaimBudget",
+        "initcodeBytes": 3477,
+        "constructorArgumentBytes": 0,
+        "transactionBytesUpperBound": 3677,
+        "calldataGas": 54912
+      },
+      {
+        "name": "TransferAction",
+        "initcodeBytes": 2722,
+        "constructorArgumentBytes": 0,
+        "transactionBytesUpperBound": 2922,
+        "calldataGas": 42916
+      },
+      {
+        "name": "TransferToBeneficiaryAction",
+        "initcodeBytes": 2664,
+        "constructorArgumentBytes": 0,
+        "transactionBytesUpperBound": 2864,
+        "calldataGas": 42012
+      },
+      {
+        "name": "BurnAction",
+        "initcodeBytes": 2513,
+        "constructorArgumentBytes": 0,
+        "transactionBytesUpperBound": 2713,
+        "calldataGas": 39620
+      },
+      {
+        "name": "KeepAction",
+        "initcodeBytes": 1835,
+        "constructorArgumentBytes": 0,
+        "transactionBytesUpperBound": 2035,
+        "calldataGas": 28820
+      },
+      {
+        "name": "WeightSplitter",
+        "initcodeBytes": 3593,
+        "constructorArgumentBytes": 0,
+        "transactionBytesUpperBound": 3793,
+        "calldataGas": 57236
+      },
+      {
+        "name": "VaultDonateAction",
+        "initcodeBytes": 2885,
+        "constructorArgumentBytes": 0,
+        "transactionBytesUpperBound": 3085,
+        "calldataGas": 45488
+      },
+      {
+        "name": "ComponentRegistry",
+        "initcodeBytes": 5696,
+        "constructorArgumentBytes": 2656,
+        "transactionBytesUpperBound": 5896,
+        "calldataGas": 71216
+      },
+      {
+        "name": "CapitalTreePluginSetup",
+        "initcodeBytes": 20805,
+        "constructorArgumentBytes": 32,
+        "transactionBytesUpperBound": 21005,
+        "calldataGas": 329412
+      }
+    ],
+    "totalCalldataGas": 875264,
+    "totalInitcodeBytes": 56468
+  },
+  "chains": {
+    "katana": {
+      "rpc": "https://rpc.katana.network",
+      "block": "49637631",
+      "gasPriceWei": "51000000",
+      "parameters": {
+        "l1BaseFee": "550724585",
+        "blobBaseFee": "53322267",
+        "baseFeeScalar": "1368",
+        "blobBaseFeeScalar": "801949"
+      },
+      "operatorFeeWeiByGas": {
+        "0": "0",
+        "21000": "1260000000000",
+        "100000": "6000000000000",
+        "1000000": "60000000000000",
+        "10000000": "600000000000000"
+      },
+      "l1FeeUpperBoundWeiByTransactionBytes": {
+        "200": "10733898880",
+        "204": "10917313210",
+        "268": "13851942501",
+        "500": "24535827264",
+        "1000": "47554325767",
+        "1068": "50672369389",
+        "1912": "89510353913",
+        "2000": "93591322771",
+        "2035": "95196198165",
+        "2540": "118443964581",
+        "2713": "126376634383",
+        "2864": "133346378950",
+        "2922": "136005886745",
+        "3023": "140682952178",
+        "3085": "143525874304",
+        "3677": "170762902412",
+        "3793": "176127771585",
+        "3820": "177365818317",
+        "4000": "185619463198",
+        "4449": "206299428984",
+        "4517": "209417472606",
+        "5896": "272924684610",
+        "8000": "369767451217",
+        "16000": "738063427255",
+        "21005": "968431826609",
+        "32000": "1474563672165"
+      },
+      "componentCreationL1FeeUpperBoundWei": "2727925413266",
+      "stages": {
+        "dao": {
+          "gas": 1693734,
+          "transactions": 1,
+          "transactionSizeUpperBounds": [
+            2000
+          ],
+          "sizeBasis": "Conservative serialized-size allowance; helper calldata is not separately re-encoded",
+          "executionWei": "86380434000000",
+          "operatorWei": "101624040000000",
+          "l1FeeUpperBoundWei": "93591322771",
+          "totalWei": "188098065322771"
+        },
+        "componentsAndSetup": {
+          "gas": 13108877,
+          "transactions": 12,
+          "transactionSizeUpperBounds": [
+            4517,
+            1912,
+            4449,
+            3677,
+            2922,
+            2864,
+            2713,
+            2035,
+            3793,
+            3085,
+            5896,
+            21005
+          ],
+          "sizeBasis": "Compiled creation data, constructor arguments and 200-byte envelope allowance per transaction",
+          "executionWei": "668552727000000",
+          "operatorWei": "786532620000000",
+          "l1FeeUpperBoundWei": "2727925413266",
+          "totalWei": "1457813272413266"
+        },
+        "publishRepo": {
+          "gas": 880523,
+          "transactions": 1,
+          "transactionSizeUpperBounds": [
+            2000
+          ],
+          "sizeBasis": "Conservative serialized-size allowance; helper calldata is not separately re-encoded",
+          "executionWei": "44906673000000",
+          "operatorWei": "52831380000000",
+          "l1FeeUpperBoundWei": "93591322771",
+          "totalWei": "97831644322771"
+        },
+        "prepareInstallation": {
+          "gas": 1542235,
+          "transactions": 1,
+          "transactionSizeUpperBounds": [
+            16000
+          ],
+          "sizeBasis": "Conservative serialized-size allowance; helper calldata is not separately re-encoded",
+          "executionWei": "78653985000000",
+          "operatorWei": "92534100000000",
+          "l1FeeUpperBoundWei": "738063427255",
+          "totalWei": "171926148427255"
+        },
+        "installAndPause": {
+          "gas": 2894683,
+          "transactions": 1,
+          "transactionSizeUpperBounds": [
+            3820
+          ],
+          "sizeBasis": "Measured calldata length plus 200-byte envelope allowance",
+          "executionWei": "147628833000000",
+          "operatorWei": "173680980000000",
+          "l1FeeUpperBoundWei": "177365818317",
+          "totalWei": "321487178818317"
+        },
+        "deploySolver": {
+          "gas": 631830,
+          "transactions": 1,
+          "transactionSizeUpperBounds": [
+            3023
+          ],
+          "sizeBasis": "Compiled creation data, two address arguments and 200-byte envelope allowance",
+          "executionWei": "32223330000000",
+          "operatorWei": "37909800000000",
+          "l1FeeUpperBoundWei": "140682952178",
+          "totalWei": "70273812952178"
+        },
+        "authorizeSolver": {
+          "gas": 580763,
+          "transactions": 1,
+          "transactionSizeUpperBounds": [
+            1068
+          ],
+          "sizeBasis": "Measured calldata length plus 200-byte envelope allowance",
+          "executionWei": "29618913000000",
+          "operatorWei": "34845780000000",
+          "l1FeeUpperBoundWei": "50672369389",
+          "totalWei": "64515365369389"
+        },
+        "fundDaoUsdc": {
+          "gas": 86143,
+          "transactions": 1,
+          "transactionSizeUpperBounds": [
+            268
+          ],
+          "sizeBasis": "Measured calldata length plus 200-byte envelope allowance",
+          "executionWei": "4393293000000",
+          "operatorWei": "5168580000000",
+          "l1FeeUpperBoundWei": "13851942501",
+          "totalWei": "9575724942501"
+        },
+        "sync": {
+          "gas": 142878,
+          "transactions": 1,
+          "transactionSizeUpperBounds": [
+            204
+          ],
+          "sizeBasis": "4-byte function selector plus 200-byte envelope allowance per transaction",
+          "executionWei": "7286778000000",
+          "operatorWei": "8572680000000",
+          "l1FeeUpperBoundWei": "10917313210",
+          "totalWei": "15870375313210"
+        },
+        "firstStart": {
+          "gas": 177256,
+          "transactions": 2,
+          "transactionSizeUpperBounds": [
+            204,
+            204
+          ],
+          "sizeBasis": "4-byte function selector plus 200-byte envelope allowance per transaction",
+          "executionWei": "9040056000000",
+          "operatorWei": "10635360000000",
+          "l1FeeUpperBoundWei": "21834626420",
+          "totalWei": "19697250626420"
+        },
+        "pause": {
+          "gas": 117729,
+          "transactions": 1,
+          "transactionSizeUpperBounds": [
+            204
+          ],
+          "sizeBasis": "4-byte function selector plus 200-byte envelope allowance per transaction",
+          "executionWei": "6004179000000",
+          "operatorWei": "7063740000000",
+          "l1FeeUpperBoundWei": "10917313210",
+          "totalWei": "13078836313210"
+        },
+        "restart": {
+          "gas": 160156,
+          "transactions": 2,
+          "transactionSizeUpperBounds": [
+            204,
+            204
+          ],
+          "sizeBasis": "4-byte function selector plus 200-byte envelope allowance per transaction",
+          "executionWei": "8167956000000",
+          "operatorWei": "9609360000000",
+          "l1FeeUpperBoundWei": "21834626420",
+          "totalWei": "17799150626420"
+        },
+        "checkpoint": {
+          "gas": 124971,
+          "transactions": 1,
+          "transactionSizeUpperBounds": [
+            204
+          ],
+          "sizeBasis": "4-byte function selector plus 200-byte envelope allowance per transaction",
+          "executionWei": "6373521000000",
+          "operatorWei": "7498260000000",
+          "l1FeeUpperBoundWei": "10917313210",
+          "totalWei": "13882698313210"
+        },
+        "fill": {
+          "gas": 1581387,
+          "transactions": 1,
+          "transactionSizeUpperBounds": [
+            2540
+          ],
+          "sizeBasis": "Measured calldata length plus 200-byte envelope allowance",
+          "executionWei": "80650737000000",
+          "operatorWei": "94883220000000",
+          "l1FeeUpperBoundWei": "118443964581",
+          "totalWei": "175652400964581"
+        }
+      },
+      "funding": {
+        "deployer": {
+          "unbufferedWei": "2381521212568448",
+          "bufferPercent": 30,
+          "bufferedWei": "3095977576338983",
+          "suggestedWei": "3100000000000000",
+          "roundingWei": "10000000000000"
+        },
+        "operator": {
+          "unbufferedWei": "317407506264200",
+          "bufferPercent": 30,
+          "bufferedWei": "412629758143460",
+          "suggestedWei": "420000000000000",
+          "roundingWei": "10000000000000"
+        },
+        "solverTenFills": {
+          "unbufferedWei": "1756524009645810",
+          "bufferPercent": 30,
+          "bufferedWei": "2283481212539553",
+          "suggestedWei": "2290000000000000",
+          "roundingWei": "10000000000000"
+        },
+        "solver": {
+          "unbufferedWei": "17565240096458100",
+          "bufferPercent": 30,
+          "bufferedWei": "22834812125395530",
+          "suggestedWei": "22840000000000000",
+          "roundingWei": "10000000000000"
+        },
+        "seventyTwoHours": {
+          "durationHours": 72,
+          "expectedFillsRoundedUp": 69,
+          "gasReserveFills": 100,
+          "unbufferedSolverWei": "17565240096458100",
+          "bufferPercent": 30,
+          "bufferedSolverWei": "22834812125395530",
+          "suggestedSolverWei": "22840000000000000",
+          "suggestedTotalEthWei": "26360000000000000",
+          "buybackUsdcRawAtStreamRateRoundedUp": "42857143",
+          "suggestedDaoUsdcRaw": "50000000",
+          "basis": "Saved 4 December price/fee snapshot; fresh checkpoint; gas reserve includes extra fills and 30% fee margin. No guaranteed duration under arbitrary market/fee changes."
+        }
+      },
+      "measurementStatus": "complete fork fill passed",
+      "fillScenario": {
+        "demandedToken": "KAT",
+        "demandPerFill": "231000000000000000000",
+        "route": "Sushi V3 -> avKAT donation"
+      }
+    },
+    "coinage": {
+      "rpc": "https://mainnet.base.org",
+      "block": "65950336",
+      "gasPriceWei": "7638232",
+      "parameters": {
+        "l1BaseFee": "742374983",
+        "blobBaseFee": "49851541",
+        "baseFeeScalar": "2269",
+        "blobBaseFeeScalar": "1055762"
+      },
+      "operatorFeeWeiByGas": {
+        "0": "0",
+        "21000": "0",
+        "100000": "0",
+        "1000000": "0",
+        "10000000": "0"
+      },
+      "l1FeeUpperBoundWeiByTransactionBytes": {
+        "200": "15583607062",
+        "204": "15849890254",
+        "268": "20110421331",
+        "500": "35621417280",
+        "1000": "69039957909",
+        "1068": "73566772178",
+        "1912": "129952238140",
+        "2000": "135877039168",
+        "2035": "138207017100",
+        "2604": "176218942796",
+        "2713": "183475159785",
+        "2864": "193593921091",
+        "2922": "197455027379",
+        "3023": "204245248781",
+        "3085": "208372638261",
+        "3677": "247915692313",
+        "3793": "255704475686",
+        "3820": "257501887234",
+        "4000": "269484630886",
+        "4449": "299508060814",
+        "4517": "304034875082",
+        "5896": "396235430404",
+        "8000": "536832955920",
+        "16000": "1071529605987",
+        "21005": "1405981295471",
+        "32000": "2140789764524"
+      },
+      "componentCreationL1FeeUpperBoundWei": "3960435831526",
+      "stages": {
+        "dao": {
+          "gas": 1944749,
+          "transactions": 1,
+          "transactionSizeUpperBounds": [
+            2000
+          ],
+          "sizeBasis": "Conservative serialized-size allowance; helper calldata is not separately re-encoded",
+          "executionWei": "14854444043768",
+          "operatorWei": "0",
+          "l1FeeUpperBoundWei": "135877039168",
+          "totalWei": "14990321082936"
+        },
+        "componentsAndSetup": {
+          "gas": 13108865,
+          "transactions": 12,
+          "transactionSizeUpperBounds": [
+            4517,
+            1912,
+            4449,
+            3677,
+            2922,
+            2864,
+            2713,
+            2035,
+            3793,
+            3085,
+            5896,
+            21005
+          ],
+          "sizeBasis": "Compiled creation data, constructor arguments and 200-byte envelope allowance per transaction",
+          "executionWei": "100128552126680",
+          "operatorWei": "0",
+          "l1FeeUpperBoundWei": "3960435831526",
+          "totalWei": "104088987958206"
+        },
+        "publishRepo": {
+          "gas": 999206,
+          "transactions": 1,
+          "transactionSizeUpperBounds": [
+            2000
+          ],
+          "sizeBasis": "Conservative serialized-size allowance; helper calldata is not separately re-encoded",
+          "executionWei": "7632167243792",
+          "operatorWei": "0",
+          "l1FeeUpperBoundWei": "135877039168",
+          "totalWei": "7768044282960"
+        },
+        "prepareInstallation": {
+          "gas": 1506637,
+          "transactions": 1,
+          "transactionSizeUpperBounds": [
+            16000
+          ],
+          "sizeBasis": "Conservative serialized-size allowance; helper calldata is not separately re-encoded",
+          "executionWei": "11508042945784",
+          "operatorWei": "0",
+          "l1FeeUpperBoundWei": "1071529605987",
+          "totalWei": "12579572551771"
+        },
+        "installAndPause": {
+          "gas": 2906523,
+          "transactions": 1,
+          "transactionSizeUpperBounds": [
+            3820
+          ],
+          "sizeBasis": "Measured calldata length plus 200-byte envelope allowance",
+          "executionWei": "22200696987336",
+          "operatorWei": "0",
+          "l1FeeUpperBoundWei": "257501887234",
+          "totalWei": "22458198874570"
+        },
+        "deploySolver": {
+          "gas": 631830,
+          "transactions": 1,
+          "transactionSizeUpperBounds": [
+            3023
+          ],
+          "sizeBasis": "Compiled creation data, two address arguments and 200-byte envelope allowance",
+          "executionWei": "4826064124560",
+          "operatorWei": "0",
+          "l1FeeUpperBoundWei": "204245248781",
+          "totalWei": "5030309373341"
+        },
+        "authorizeSolver": {
+          "gas": 579395,
+          "transactions": 1,
+          "transactionSizeUpperBounds": [
+            1068
+          ],
+          "sizeBasis": "Measured calldata length plus 200-byte envelope allowance",
+          "executionWei": "4425553429640",
+          "operatorWei": "0",
+          "l1FeeUpperBoundWei": "73566772178",
+          "totalWei": "4499120201818"
+        },
+        "fundDaoUsdc": {
+          "gas": 87225,
+          "transactions": 1,
+          "transactionSizeUpperBounds": [
+            268
+          ],
+          "sizeBasis": "Measured calldata length plus 200-byte envelope allowance",
+          "executionWei": "666244786200",
+          "operatorWei": "0",
+          "l1FeeUpperBoundWei": "20110421331",
+          "totalWei": "686355207531"
+        },
+        "sync": {
+          "gas": 142232,
+          "transactions": 1,
+          "transactionSizeUpperBounds": [
+            204
+          ],
+          "sizeBasis": "4-byte function selector plus 200-byte envelope allowance per transaction",
+          "executionWei": "1086401013824",
+          "operatorWei": "0",
+          "l1FeeUpperBoundWei": "15849890254",
+          "totalWei": "1102250904078"
+        },
+        "firstStart": {
+          "gas": 176244,
+          "transactions": 2,
+          "transactionSizeUpperBounds": [
+            204,
+            204
+          ],
+          "sizeBasis": "4-byte function selector plus 200-byte envelope allowance per transaction",
+          "executionWei": "1346192560608",
+          "operatorWei": "0",
+          "l1FeeUpperBoundWei": "31699780508",
+          "totalWei": "1377892341116"
+        },
+        "pause": {
+          "gas": 117341,
+          "transactions": 1,
+          "transactionSizeUpperBounds": [
+            204
+          ],
+          "sizeBasis": "4-byte function selector plus 200-byte envelope allowance per transaction",
+          "executionWei": "896277781112",
+          "operatorWei": "0",
+          "l1FeeUpperBoundWei": "15849890254",
+          "totalWei": "912127671366"
+        },
+        "restart": {
+          "gas": 159144,
+          "transactions": 2,
+          "transactionSizeUpperBounds": [
+            204,
+            204
+          ],
+          "sizeBasis": "4-byte function selector plus 200-byte envelope allowance per transaction",
+          "executionWei": "1215578793408",
+          "operatorWei": "0",
+          "l1FeeUpperBoundWei": "31699780508",
+          "totalWei": "1247278573916"
+        },
+        "checkpoint": {
+          "gas": 124325,
+          "transactions": 1,
+          "transactionSizeUpperBounds": [
+            204
+          ],
+          "sizeBasis": "4-byte function selector plus 200-byte envelope allowance per transaction",
+          "executionWei": "949623193400",
+          "operatorWei": "0",
+          "l1FeeUpperBoundWei": "15849890254",
+          "totalWei": "965473083654"
+        },
+        "fill": {
+          "gas": 847572,
+          "transactions": 1,
+          "transactionSizeUpperBounds": [
+            2604
+          ],
+          "sizeBasis": "Measured calldata length plus 200-byte envelope allowance",
+          "executionWei": "6473951572704",
+          "operatorWei": "0",
+          "l1FeeUpperBoundWei": "176218942796",
+          "totalWei": "6650170515500"
+        }
+      },
+      "funding": {
+        "deployer": {
+          "unbufferedWei": "172100909533133",
+          "bufferPercent": 30,
+          "bufferedWei": "223731182393073",
+          "suggestedWei": "230000000000000",
+          "roundingWei": "10000000000000"
+        },
+        "operator": {
+          "unbufferedWei": "22045018081560",
+          "bufferPercent": 30,
+          "bufferedWei": "28658523506028",
+          "suggestedWei": "30000000000000",
+          "roundingWei": "10000000000000"
+        },
+        "solverTenFills": {
+          "unbufferedWei": "66501705155000",
+          "bufferPercent": 30,
+          "bufferedWei": "86452216701500",
+          "suggestedWei": "90000000000000",
+          "roundingWei": "10000000000000"
+        },
+        "solver": {
+          "unbufferedWei": "665017051550000",
+          "bufferPercent": 30,
+          "bufferedWei": "864522167015000",
+          "suggestedWei": "870000000000000",
+          "roundingWei": "10000000000000"
+        },
+        "seventyTwoHours": {
+          "durationHours": 72,
+          "expectedFillsRoundedUp": 160,
+          "gasReserveFills": 200,
+          "unbufferedSolverWei": "1330034103100000",
+          "bufferPercent": 30,
+          "bufferedSolverWei": "1729044334030000",
+          "suggestedSolverWei": "1730000000000000",
+          "suggestedTotalEthWei": "1990000000000000",
+          "buybackUsdcRawAtStreamRateRoundedUp": "42857143",
+          "suggestedDaoUsdcRaw": "50000000",
+          "basis": "Saved 4 December price/fee snapshot; fresh checkpoint; gas reserve includes extra fills and 30% fee margin. No guaranteed duration under arbitrary market/fee changes."
+        }
+      },
+      "measurementStatus": "complete fork fill passed",
+      "fillScenario": {
+        "demandedToken": "COINAGE",
+        "demandPerFill": "2426000000000000000000",
+        "route": "Aerodrome V1 volatile -> Keep"
+      }
+    }
+  },
+  "method": "Pinned-block read-only eth_call. Gas used is supplied by the separate local Foundry fork measurement. L1 fees use the oracle upper-bound method, not an actual mined receipt."
+}

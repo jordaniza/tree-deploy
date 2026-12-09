@@ -1,0 +1,33 @@
+{
+  "chainId": 8453,
+  "deployer": "0x1c3cab26862b4aD85A25d7B7F5Ed394B240E6670",
+  "solverSigner": "0xe44A78A43c57B4a3CFaE13614684c43A9b5190D5",
+  "daoFactory": "0xcc602EA573a42eBeC290f33F49D4A87177ebB8d2",
+  "multisigRepo": "0xcDC4b0BC63AEfFf3a7826A19D101406C6322A585",
+  "metadataUri": "",
+  "trustedController": "0xD16cDF2a618b37eB5aDB1219BC706A739D8Bf510",
+  "multisig": {
+    "members": [
+      "0x1c3cab26862b4aD85A25d7B7F5Ed394B240E6670"
+    ],
+    "minApprovals": 1
+  },
+  "recipe": {
+    "kind": "keep",
+    "offeredToken": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+    "demandedToken": "0xf4d7fd100b5b03e51261a2e6a673632ef2c68896",
+    "amountPerEpoch": "100000000",
+    "epochSeconds": 604800,
+    "maxBudget": "538056",
+    "demandPerFill": "2426000000000000000000",
+    "feeRecipient": "0xe44A78A43c57B4a3CFaE13614684c43A9b5190D5",
+    "feeBps": 1,
+    "publicTrigger": false
+  },
+  "funding": {
+    "deployerReserveWei": "230000000000000",
+    "operatorTargetWei": "30000000000000",
+    "solverTargetWei": "1730000000000000",
+    "transferFeeReserveWei": "10000000000000"
+  }
+}
