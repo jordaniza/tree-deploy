@@ -1,19 +1,19 @@
 // SPDX-License-Identifier: MIT
 pragma solidity 0.8.28;
 
-import {Script, VmSafe} from "forge-std/Script.sol";
+import {VmSafe} from "forge-std/Script.sol";
 import {stdJson} from "forge-std/StdJson.sol";
-import {SafeCast} from "@openzeppelin/contracts/utils/math/SafeCast.sol";
 import {DAO} from "@aragon/osx/core/dao/DAO.sol";
 import {DAOFactory} from "@aragon/osx/framework/dao/DAOFactory.sol";
 import {PluginRepo} from "@aragon/osx/framework/plugin/repo/PluginRepo.sol";
 import {PluginSetupRef} from "@aragon/osx/framework/plugin/setup/PluginSetupProcessorHelpers.sol";
 import {IPlugin} from "@aragon/osx-commons-contracts/src/plugin/IPlugin.sol";
+import {Executor} from "@aragon/osx-commons-contracts/src/executors/Executor.sol";
+import {ReleaseConfig} from "../utils/ReleaseConfig.sol";
 
-/// Create an OSx DAO with the standard Multisig 1.3 plugin
-contract DeployDao is Script {
+/// Create one OSx DAO with two standard Multisig 1.3 plugins
+contract DeployDao is ReleaseConfig {
     using stdJson for string;
-    using SafeCast for uint256;
 
     struct MultisigSettings {
         bool onlyListed;
@@ -24,56 +24,68 @@ contract DeployDao is Script {
     function run(string memory configPath, string memory outputPath) external {
         string memory config = vm.readFile(configPath);
         require(block.chainid == config.readUint(".chainId"), "Wrong chain");
+        require(!vm.exists(outputPath), "DAO record exists; use a fresh directory");
+        validateRelease(config);
 
+        require(isDual(config), "Use dual-plugin config");
         vm.startBroadcast();
-        (address dao, address multisig) = createDao(config);
+        DualDao memory deployed = createDualDao(config);
         vm.stopBroadcast();
-
-        // A dry run must not overwrite a deployment record. --broadcast still requires receipt checks.
-        if (vm.isContext(VmSafe.ForgeContext.ScriptBroadcast)) {
-            writeDeployment(dao, multisig, outputPath);
-        }
+        if (vm.isContext(VmSafe.ForgeContext.ScriptBroadcast)) writeDualDeployment(config, deployed, outputPath);
     }
 
-    /// Create the configured multisig DAO; shared by the runner and fork estimates.
-    function createDao(string memory config) public returns (address daoAddress, address multisig) {
-        DAOFactory.PluginSettings[] memory plugins = multisigSettings(config);
+    struct DualDao {
+        address dao;
+        address aragonMultisig;
+        address protocolMultisig;
+        address executor;
+    }
+
+    /// Two standard Multisig 1.3 instances, both temporarily 1-of-1 with the deployer.
+    /// Delegatecall to the standard stateless executor makes action calls originate at each plugin.
+    function createDualDao(string memory config) public returns (DualDao memory d) {
+        require(isDual(config), "Use dual-plugin config");
+        address deployer = config.readAddress(".deployer");
+        require(deployer != address(0), "Set deployer");
+        d.executor = address(new Executor());
+        address[] memory members = new address[](1);
+        members[0] = deployer;
+        DAOFactory.PluginSettings[] memory plugins = new DAOFactory.PluginSettings[](2);
+        for (uint256 i; i < plugins.length; ++i) {
+            plugins[i] = DAOFactory.PluginSettings({
+                pluginSetupRef: PluginSetupRef(PluginRepo.Tag(1, 3), PluginRepo(config.readAddress(".multisigRepo"))),
+                data: abi.encode(
+                    members,
+                    MultisigSettings(true, 1),
+                    IPlugin.TargetConfig(d.executor, IPlugin.Operation.DelegateCall),
+                    bytes(i == 0 ? "Aragon team" : "Protocol team")
+                )
+            });
+        }
         DAOFactory.DAOSettings memory settings = DAOFactory.DAOSettings({
             trustedForwarder: address(0), daoURI: "", subdomain: "", metadata: bytes(config.readString(".metadataUri"))
         });
         (DAO dao, DAOFactory.InstalledPlugin[] memory installed) =
             DAOFactory(config.readAddress(".daoFactory")).createDao(settings, plugins);
-        return (address(dao), installed[0].plugin);
+        require(installed.length == 2, "Expected two plugins");
+        d.dao = address(dao);
+        d.aragonMultisig = installed[0].plugin;
+        d.protocolMultisig = installed[1].plugin;
+        require(!dao.hasPermission(d.dao, deployer, dao.ROOT_PERMISSION_ID(), ""), "Unexpected deployer ROOT");
+        require(!dao.hasPermission(d.dao, deployer, dao.EXECUTE_PERMISSION_ID(), ""), "Unexpected deployer EXECUTE");
     }
 
-    /// Encode the standard Multisig 1.3 setup inputs, requiring members to create proposals.
-    function multisigSettings(string memory config) internal pure returns (DAOFactory.PluginSettings[] memory plugins) {
-        address[] memory members = config.readAddressArray(".multisig.members");
-        for (uint256 i; i < members.length; ++i) {
-            require(members[i] != address(0), "Set multisig member address");
-        }
-        uint16 approvals = config.readUint(".multisig.minApprovals").toUint16();
-
-        plugins = new DAOFactory.PluginSettings[](1);
-        plugins[0] = DAOFactory.PluginSettings({
-            pluginSetupRef: PluginSetupRef(PluginRepo.Tag(1, 3), PluginRepo(config.readAddress(".multisigRepo"))),
-            // A zero target means normal DAO execution.
-            data: abi.encode(
-                members,
-                MultisigSettings(true, approvals),
-                IPlugin.TargetConfig(address(0), IPlugin.Operation.Call),
-                bytes("")
-            )
-        });
-    }
-
-    /// Record public identities without treating simulation output as proof of deployment.
-    /// @dev Each call adds a field to the same in-memory "dao" object; the last returns the complete JSON.
-    function writeDeployment(address dao, address multisig, string memory outputPath) internal {
-        vm.serializeString("dao", "status", "check-foundry-receipts");
-        vm.serializeUint("dao", "chainId", block.chainid);
-        vm.serializeAddress("dao", "dao", dao);
-        string memory record = vm.serializeAddress("dao", "multisig", multisig);
-        vm.writeJson(record, outputPath);
+    function writeDualDeployment(string memory config, DualDao memory d, string memory path) internal {
+        vm.serializeString("dual-dao", "status", "bootstrap-check-foundry-receipts");
+        vm.serializeString("dual-dao", "governanceModel", "dual-plugin");
+        vm.serializeUint("dual-dao", "chainId", block.chainid);
+        // Lower bound for the handover proposal-log scan; actual inclusion may be later.
+        vm.serializeUint("dual-dao", "creationBlock", block.number);
+        vm.serializeAddress("dual-dao", "deployer", config.readAddress(".deployer"));
+        vm.serializeAddress("dual-dao", "dao", d.dao);
+        vm.serializeAddress("dual-dao", "aragonMultisig", d.aragonMultisig);
+        vm.serializeAddress("dual-dao", "protocolMultisig", d.protocolMultisig);
+        string memory record = vm.serializeAddress("dual-dao", "executor", d.executor);
+        vm.writeJson(record, path);
     }
 }

@@ -1,10 +1,11 @@
 {
   "components": {
-    "StreamBudget": "https://raw.githubusercontent.com/aragon/capital-tree/44e400e126c8de06b18fc5622f85edb3c5ee5809/metadata/components/StreamBudget.json",
-    "OpenFillAction": "https://raw.githubusercontent.com/aragon/capital-tree/44e400e126c8de06b18fc5622f85edb3c5ee5809/metadata/components/OpenFillAction.json",
-    "TransferAction": "https://raw.githubusercontent.com/aragon/capital-tree/44e400e126c8de06b18fc5622f85edb3c5ee5809/metadata/components/TransferAction.json",
-    "KeepAction": "https://raw.githubusercontent.com/aragon/capital-tree/44e400e126c8de06b18fc5622f85edb3c5ee5809/metadata/components/KeepAction.json",
-    "WeightSplitter": "https://raw.githubusercontent.com/aragon/capital-tree/44e400e126c8de06b18fc5622f85edb3c5ee5809/metadata/components/WeightSplitter.json",
-    "VaultDonateAction": "https://raw.githubusercontent.com/aragon/capital-tree/44e400e126c8de06b18fc5622f85edb3c5ee5809/metadata/components/VaultDonateAction.json"
+    "StreamBudget": "https://raw.githubusercontent.com/aragon/capital-tree/4c30a4ddd45e342f2117a2d553f4fede24bac814/metadata/components/StreamBudget.json",
+    "OpenFillAction": "https://raw.githubusercontent.com/aragon/capital-tree/4c30a4ddd45e342f2117a2d553f4fede24bac814/metadata/components/OpenFillAction.json",
+    "TransferAction": "https://raw.githubusercontent.com/aragon/capital-tree/4c30a4ddd45e342f2117a2d553f4fede24bac814/metadata/components/TransferAction.json",
+    "KeepAction": "https://raw.githubusercontent.com/aragon/capital-tree/4c30a4ddd45e342f2117a2d553f4fede24bac814/metadata/components/KeepAction.json",
+    "WeightSplitter": "https://raw.githubusercontent.com/aragon/capital-tree/4c30a4ddd45e342f2117a2d553f4fede24bac814/metadata/components/WeightSplitter.json",
+    "VaultDonateAction": "https://raw.githubusercontent.com/aragon/capital-tree/4c30a4ddd45e342f2117a2d553f4fede24bac814/metadata/components/VaultDonateAction.json",
+    "BurnAction": "https://raw.githubusercontent.com/aragon/capital-tree/4c30a4ddd45e342f2117a2d553f4fede24bac814/metadata/components/BurnAction.json"
   }
 }

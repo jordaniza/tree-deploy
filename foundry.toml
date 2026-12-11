@@ -21,6 +21,7 @@ remappings = [
 ]
 fs_permissions = [
   { access = "read", path = "./config" },
+  { access = "read-write", path = "./output" },
   { access = "read-write", path = "./deployments" }
 ]
 

@@ -1,0 +1,35 @@
+{
+  "chainId": 8453,
+  "receiptsSuccessful": 8,
+  "pending": 0,
+  "addresses": {
+    "budget": "0xC51952d3C63EA3d1f8F2A1d03931C97CC7F542e7",
+    "chainId": 8453,
+    "contractCommit": "4c30a4ddd45e342f2117a2d553f4fede24bac814",
+    "dao": "0xce30D2dFB82ED96bF745E756097Dea9A8936656F",
+    "demandedToken": "0xF4d7fD100b5B03e51261a2E6a673632eF2c68896",
+    "helpers": [
+      "0xC51952d3C63EA3d1f8F2A1d03931C97CC7F542e7",
+      "0xFB29204FfF9887d40C23B224Fd0b68C21D83A1A0",
+      "0x76dc2F09F950C33C0B2ABb4fe9434C003E6EA25f",
+      "0x492043b020F81C403b5409fAc873bD0ee157C3fE",
+      "0x949E36Ac20e20c3424F2b274369aE8f8Ce52FCe0"
+    ],
+    "installationMode": "direct-setup",
+    "offeredToken": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+    "openFillAction": "0xFB29204FfF9887d40C23B224Fd0b68C21D83A1A0",
+    "plugin": "0x45aA71D77a023C60482dCA95D59CbC42C695ddF1",
+    "pluginImplementation": "0x0cbb47509A2123caC7248570856Bb1b46155a37c",
+    "registry": "0x7FCb98E23EC2c8815b58AeDF1244fbcfAC08C8A9",
+    "registryManagementDao": "0x264308C03feAfA071C97b73b09E911530CCCd216",
+    "setup": "0xf6ACf40a97c06e77aB372c65E334cB5bd7422378",
+    "status": "prepared-check-foundry-receipts-and-execute-proposal",
+    "trustedController": "0x3caDA899DA9977ceeEe5901772E032ec9Aa6319B"
+  },
+  "checkedBlock": 68923241,
+  "checkedTimestamp": 1796975023,
+  "preparedPluginPaused": false,
+  "streamStarted": false,
+  "permissionInstallationPending": true,
+  "allExpectedCodePresent": true
+}

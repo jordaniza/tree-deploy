@@ -1,0 +1,1322 @@
+{
+  "reviewDate": "2026-12-10",
+  "contractTarget": "4c30a4ddd45e342f2117a2d553f4fede24bac814",
+  "limitations": [
+    "Recorded DAO creation grants/revokes plus installation and solver authorization arrays were compared with live hasPermission calls at fixed blocks. This is not an exhaustive scan for unknown additional grantees.",
+    "CREATE_PROPOSAL wildcard condition was exercised using the known listed deployer; it was not treated as unconditional public proposal access.",
+    "No Safe address was supplied; user will deploy the Aragon Safe. No ownership handover or transaction was submitted."
+  ],
+  "blockNumbers": {
+    "coinage": "68526214",
+    "katana": "50152807"
+  },
+  "addressChecks": [
+    {
+      "client": "coinage",
+      "check": "memberCount",
+      "result": "1",
+      "exitCode": 0
+    },
+    {
+      "client": "coinage",
+      "check": "deployerMember",
+      "result": "true",
+      "exitCode": 0
+    },
+    {
+      "client": "coinage",
+      "check": "multisigSettings",
+      "result": "true\n1",
+      "exitCode": 0
+    },
+    {
+      "client": "coinage",
+      "check": "deployerCode",
+      "result": "0x",
+      "exitCode": 0
+    },
+    {
+      "client": "coinage",
+      "check": "controllerCode",
+      "result": "0x",
+      "exitCode": 0
+    },
+    {
+      "client": "coinage",
+      "check": "signerCode",
+      "result": "0x",
+      "exitCode": 0
+    },
+    {
+      "client": "coinage",
+      "check": "block",
+      "result": "{\"number\":\"0x415a086\",\"hash\":\"0x9a503676bf5295b4f4893e4f0b01b3fafa8b166f6e5b3a85168e5cb46d2333e8\",\"timestamp\":\"0x6b1a7382\",\"utc\":\"2026-12-10T09:40:18.000Z\"}",
+      "exitCode": 0
+    },
+    {
+      "client": "katana",
+      "check": "memberCount",
+      "result": "1",
+      "exitCode": 0
+    },
+    {
+      "client": "katana",
+      "check": "deployerMember",
+      "result": "true",
+      "exitCode": 0
+    },
+    {
+      "client": "katana",
+      "check": "multisigSettings",
+      "result": "true\n1",
+      "exitCode": 0
+    },
+    {
+      "client": "katana",
+      "check": "deployerCode",
+      "result": "0x",
+      "exitCode": 0
+    },
+    {
+      "client": "katana",
+      "check": "controllerCode",
+      "result": "0x",
+      "exitCode": 0
+    },
+    {
+      "client": "katana",
+      "check": "signerCode",
+      "result": "0x",
+      "exitCode": 0
+    },
+    {
+      "client": "katana",
+      "check": "block",
+      "result": "{\"number\":\"0x2fd4567\",\"hash\":\"0xb99b88c6d3b26a70a49456585a7d57495783558d0a439b9082bcf6f72ec0c4d8\",\"timestamp\":\"0x6b1a7382\",\"utc\":\"2026-12-10T09:40:18.000Z\"}",
+      "exitCode": 0
+    }
+  ],
+  "deployments": [
+    {
+      "client": "coinage",
+      "config": {
+        "chainId": 8453,
+        "deployer": "0x1c3cab26862b4aD85A25d7B7F5Ed394B240E6670",
+        "solverSigner": "0xe44A78A43c57B4a3CFaE13614684c43A9b5190D5",
+        "daoFactory": "0xcc602EA573a42eBeC290f33F49D4A87177ebB8d2",
+        "multisigRepo": "0xcDC4b0BC63AEfFf3a7826A19D101406C6322A585",
+        "metadataUri": "",
+        "trustedController": "0xD16cDF2a618b37eB5aDB1219BC706A739D8Bf510",
+        "multisig": {
+          "members": [
+            "0x1c3cab26862b4aD85A25d7B7F5Ed394B240E6670"
+          ],
+          "minApprovals": 1
+        },
+        "recipe": {
+          "kind": "keep",
+          "offeredToken": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "demandedToken": "0xf4d7fd100b5b03e51261a2e6a673632ef2c68896",
+          "amountPerEpoch": "100000000",
+          "epochSeconds": 604800,
+          "maxBudget": "538056",
+          "demandPerFill": "2426000000000000000000",
+          "feeRecipient": "0xe44A78A43c57B4a3CFaE13614684c43A9b5190D5",
+          "feeBps": 1,
+          "publicTrigger": false
+        },
+        "funding": {
+          "deployerReserveWei": "230000000000000",
+          "operatorTargetWei": "30000000000000",
+          "solverTargetWei": "1730000000000000",
+          "transferFeeReserveWei": "10000000000000"
+        }
+      },
+      "dao": {
+        "chainId": 8453,
+        "dao": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+        "multisig": "0x11e44176d7B0CC1aF777dFf3C9725e3384fdBFe4",
+        "status": "check-foundry-receipts"
+      },
+      "installation": {
+        "budget": "0xcbe97880CFD3c03766980f3477d3c54B4e38F204",
+        "chainId": 8453,
+        "dao": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+        "demandedToken": "0xF4d7fD100b5B03e51261a2E6a673632eF2c68896",
+        "installationMode": "direct-setup",
+        "offeredToken": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "openFillAction": "0x6434F73618eeefb3BD94A842E2f5470389051f4E",
+        "plugin": "0x0b875Eee12479405d5Ef65348A91Bf3E450892fA",
+        "registry": "0xf8628c320BE87080c842d475eaeAce61827495D5",
+        "setup": "0x6D77A26Aafa1901D8Fd24F74db4d03439eed50F3",
+        "status": "prepared-check-foundry-receipts-and-execute-proposal",
+        "trustedController": "0xD16cDF2a618b37eB5aDB1219BC706A739D8Bf510"
+      },
+      "solver": {
+        "chainId": 8453,
+        "dao": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+        "plugin": "0x0b875Eee12479405d5Ef65348A91Bf3E450892fA",
+        "signerAddress": "0xe44A78A43c57B4a3CFaE13614684c43A9b5190D5",
+        "solver": "0x07B6Fa5A718545f554D97004d3B2A01104896D9E"
+      },
+      "permissions": [
+        {
+          "where": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+          "who": "0xcc602EA573a42eBeC290f33F49D4A87177ebB8d2",
+          "permissionId": "0x815fe80e4b37c8582a3b773d1d7071f983eacfd56b5965db654f3087c25ada33",
+          "condition": null,
+          "permission": "ROOT_PERMISSION",
+          "expected": false
+        },
+        {
+          "where": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+          "who": "0x91a851E9Ed7F2c6d41b15F76e4a88f5A37067cC9",
+          "permissionId": "0x815fe80e4b37c8582a3b773d1d7071f983eacfd56b5965db654f3087c25ada33",
+          "condition": null,
+          "permission": "ROOT_PERMISSION",
+          "expected": false
+        },
+        {
+          "where": "0x91a851E9Ed7F2c6d41b15F76e4a88f5A37067cC9",
+          "who": "0xcc602EA573a42eBeC290f33F49D4A87177ebB8d2",
+          "permissionId": "0xf796b89427c6552c1ac705d833bfb7909f8eb5ce502c1db97f85fabc6ad83548",
+          "condition": null,
+          "permission": "APPLY_INSTALLATION_PERMISSION",
+          "expected": false
+        },
+        {
+          "where": "0x11e44176d7B0CC1aF777dFf3C9725e3384fdBFe4",
+          "who": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+          "permissionId": "0xb1750e46d35a0069c8465b8643e7838d2149a842a2db8ee233d9835590040cad",
+          "condition": "0x0000000000000000000000000000000000000002",
+          "permission": "UPDATE_MULTISIG_SETTINGS_PERMISSION",
+          "expected": true
+        },
+        {
+          "where": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+          "who": "0x11e44176d7B0CC1aF777dFf3C9725e3384fdBFe4",
+          "permissionId": "0xbf04b4486c9663d805744005c3da000eda93de6e3308a4a7a812eb565327b78d",
+          "condition": "0x0000000000000000000000000000000000000002",
+          "permission": "EXECUTE_PERMISSION",
+          "expected": true
+        },
+        {
+          "where": "0x11e44176d7B0CC1aF777dFf3C9725e3384fdBFe4",
+          "who": "0xFFfFfFffFFfffFFfFFfFFFFFffFFFffffFfFFFfF",
+          "permissionId": "0x8c433a4cd6b51969eca37f974940894297b9fcf4b282a213fea5cd8f85289c90",
+          "condition": "0xEB6ae18Cb7e5c48177c022B8B36305E00d480a60",
+          "permission": "CREATE_PROPOSAL_PERMISSION",
+          "expected": true
+        },
+        {
+          "where": "0x11e44176d7B0CC1aF777dFf3C9725e3384fdBFe4",
+          "who": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+          "permissionId": "0x568cc693d84eb1901f8bcecba154cbdef23ca3cf67efc0a0b698528a06c660f7",
+          "condition": "0x0000000000000000000000000000000000000002",
+          "permission": "SET_TARGET_CONFIG_PERMISSION",
+          "expected": true
+        },
+        {
+          "where": "0x11e44176d7B0CC1aF777dFf3C9725e3384fdBFe4",
+          "who": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+          "permissionId": "0x4707e94b25cfce1a7c363508fbb838c35864388ad77284b248282b9746982b9b",
+          "condition": "0x0000000000000000000000000000000000000002",
+          "permission": "SET_METADATA_PERMISSION",
+          "expected": true
+        },
+        {
+          "where": "0x11e44176d7B0CC1aF777dFf3C9725e3384fdBFe4",
+          "who": "0xFFfFfFffFFfffFFfFFfFFFFFffFFFffffFfFFFfF",
+          "permissionId": "0xf281525e53675515a6ba7cc7bea8a81e649b3608423ee2d73be1752cea887889",
+          "condition": "0x0000000000000000000000000000000000000002",
+          "permission": "EXECUTE_PROPOSAL_PERMISSION",
+          "expected": true
+        },
+        {
+          "where": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+          "who": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+          "permissionId": "0x815fe80e4b37c8582a3b773d1d7071f983eacfd56b5965db654f3087c25ada33",
+          "condition": "0x0000000000000000000000000000000000000002",
+          "permission": "ROOT_PERMISSION",
+          "expected": true
+        },
+        {
+          "where": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+          "who": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+          "permissionId": "0x1f53edd44352e5d15bad2b29233baa93bcd595e09457780bc7c5445bbbe751cc",
+          "condition": "0x0000000000000000000000000000000000000002",
+          "permission": "UPGRADE_DAO_PERMISSION",
+          "expected": true
+        },
+        {
+          "where": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+          "who": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+          "permissionId": "0x06d294bc8cbad2e393408b20dd019a772661f60b8d633e56761157cb1ec85f8c",
+          "condition": "0x0000000000000000000000000000000000000002",
+          "permission": "SET_TRUSTED_FORWARDER_PERMISSION",
+          "expected": true
+        },
+        {
+          "where": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+          "who": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+          "permissionId": "0x4707e94b25cfce1a7c363508fbb838c35864388ad77284b248282b9746982b9b",
+          "condition": "0x0000000000000000000000000000000000000002",
+          "permission": "SET_METADATA_PERMISSION",
+          "expected": true
+        },
+        {
+          "where": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+          "who": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+          "permissionId": "0xfaf505be9907aa6951c2ebe5b0312f4980e14f21912ed355372103cc8bd683bc",
+          "condition": "0x0000000000000000000000000000000000000002",
+          "permission": "REGISTER_STANDARD_CALLBACK_PERMISSION",
+          "expected": true
+        },
+        {
+          "operation": 0,
+          "where": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+          "who": "0x0b875Eee12479405d5Ef65348A91Bf3E450892fA",
+          "condition": "0x0000000000000000000000000000000000000000",
+          "permissionId": "0xbf04b4486c9663d805744005c3da000eda93de6e3308a4a7a812eb565327b78d",
+          "permission": "EXECUTE_PERMISSION",
+          "expected": true
+        },
+        {
+          "operation": 0,
+          "where": "0x0b875Eee12479405d5Ef65348A91Bf3E450892fA",
+          "who": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+          "condition": "0x0000000000000000000000000000000000000000",
+          "permissionId": "0x8a9999cb5709b79cae0ec012349fac9d5e9f2586e7b32cd055879216d73aac8b",
+          "permission": "CONFIGURE_PERMISSION",
+          "expected": true
+        },
+        {
+          "operation": 0,
+          "where": "0x0b875Eee12479405d5Ef65348A91Bf3E450892fA",
+          "who": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+          "condition": "0x0000000000000000000000000000000000000000",
+          "permissionId": "0x595f29b9b81abb2cfafd1caa277c849a6317ded4aa7672cd5e076bacaf78ba3e",
+          "permission": "PAUSE_PERMISSION",
+          "expected": true
+        },
+        {
+          "operation": 0,
+          "where": "0x0b875Eee12479405d5Ef65348A91Bf3E450892fA",
+          "who": "0xD16cDF2a618b37eB5aDB1219BC706A739D8Bf510",
+          "condition": "0x0000000000000000000000000000000000000000",
+          "permissionId": "0x595f29b9b81abb2cfafd1caa277c849a6317ded4aa7672cd5e076bacaf78ba3e",
+          "permission": "PAUSE_PERMISSION",
+          "expected": true
+        },
+        {
+          "operation": 0,
+          "where": "0xcbe97880CFD3c03766980f3477d3c54B4e38F204",
+          "who": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+          "condition": "0x0000000000000000000000000000000000000000",
+          "permissionId": "0x0496611e3d1edba6500e66fbc4f655b7cf6839fef06d696b8b577425ebfbab9e",
+          "permission": "SET_SETTINGS_PERMISSION",
+          "expected": true
+        },
+        {
+          "operation": 0,
+          "where": "0xcbe97880CFD3c03766980f3477d3c54B4e38F204",
+          "who": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+          "condition": "0x0000000000000000000000000000000000000000",
+          "permissionId": "0xdd19ae42e640ad99f64e2791f4ba6e72641652869b17d4134025f0f12a60ff77",
+          "permission": "SYNC_PERMISSION",
+          "expected": true
+        },
+        {
+          "operation": 0,
+          "where": "0xcbe97880CFD3c03766980f3477d3c54B4e38F204",
+          "who": "0xD16cDF2a618b37eB5aDB1219BC706A739D8Bf510",
+          "condition": "0x0000000000000000000000000000000000000000",
+          "permissionId": "0x5be95b43f6e081e0b452d26b393ee8593cbc28beae9c1e7dc261ea10e3dc10d7",
+          "permission": "CHECKPOINT_PERMISSION",
+          "expected": true
+        },
+        {
+          "operation": 0,
+          "where": "0xcbe97880CFD3c03766980f3477d3c54B4e38F204",
+          "who": "0xD16cDF2a618b37eB5aDB1219BC706A739D8Bf510",
+          "condition": "0x0000000000000000000000000000000000000000",
+          "permissionId": "0xdd19ae42e640ad99f64e2791f4ba6e72641652869b17d4134025f0f12a60ff77",
+          "permission": "SYNC_PERMISSION",
+          "expected": true
+        },
+        {
+          "operation": 0,
+          "where": "0x6434F73618eeefb3BD94A842E2f5470389051f4E",
+          "who": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+          "condition": "0x0000000000000000000000000000000000000000",
+          "permissionId": "0x0496611e3d1edba6500e66fbc4f655b7cf6839fef06d696b8b577425ebfbab9e",
+          "permission": "SET_SETTINGS_PERMISSION",
+          "expected": true
+        },
+        {
+          "operation": 0,
+          "where": "0x52fE8536988E17d16DDC0fA2fa00252C49f83b74",
+          "who": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+          "condition": "0x0000000000000000000000000000000000000000",
+          "permissionId": "0x0496611e3d1edba6500e66fbc4f655b7cf6839fef06d696b8b577425ebfbab9e",
+          "permission": "SET_SETTINGS_PERMISSION",
+          "expected": true
+        },
+        {
+          "operation": 0,
+          "where": "0xcbe97880CFD3c03766980f3477d3c54B4e38F204",
+          "who": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+          "condition": "0x0000000000000000000000000000000000000000",
+          "permissionId": "0x5be95b43f6e081e0b452d26b393ee8593cbc28beae9c1e7dc261ea10e3dc10d7",
+          "permission": "CHECKPOINT_PERMISSION",
+          "expected": true
+        },
+        {
+          "operation": 0,
+          "where": "0xcbe97880CFD3c03766980f3477d3c54B4e38F204",
+          "who": "0x6434F73618eeefb3BD94A842E2f5470389051f4E",
+          "condition": "0x0000000000000000000000000000000000000000",
+          "permissionId": "0x5be95b43f6e081e0b452d26b393ee8593cbc28beae9c1e7dc261ea10e3dc10d7",
+          "permission": "CHECKPOINT_PERMISSION",
+          "expected": true
+        },
+        {
+          "where": "0x0b875Eee12479405d5Ef65348A91Bf3E450892fA",
+          "who": "0xFFfFfFffFFfffFFfFFfFFFFFffFFFffffFfFFFfF",
+          "permissionId": "0x09b36991c5cd21923c08ae950cbdd6399080875ceef7197c70718c3ef3e60e9a",
+          "condition": null,
+          "permission": "TRIGGER_PERMISSION",
+          "expected": false
+        },
+        {
+          "where": "0x0b875Eee12479405d5Ef65348A91Bf3E450892fA",
+          "who": "0x07B6Fa5A718545f554D97004d3B2A01104896D9E",
+          "permissionId": "0x09b36991c5cd21923c08ae950cbdd6399080875ceef7197c70718c3ef3e60e9a",
+          "condition": null,
+          "permission": "TRIGGER_PERMISSION",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "client": "katana",
+      "config": {
+        "chainId": 747474,
+        "deployer": "0x20227184CbE8C6A85eCe321Db5cda2823001570a",
+        "solverSigner": "0xA4507797bb554945022923569e611B155E6aEC19",
+        "daoFactory": "0xd59D2bEF6465cC71efEc40afd2D72901470Dd835",
+        "multisigRepo": "0x5596451d7eDeA4cba96a181c5B8A31B93A62F7dF",
+        "metadataUri": "",
+        "trustedController": "0x28c7BAf803244a06813FaDb88f69f50104D8110C",
+        "multisig": {
+          "members": [
+            "0x20227184CbE8C6A85eCe321Db5cda2823001570a"
+          ],
+          "minApprovals": 1
+        },
+        "recipe": {
+          "kind": "donate",
+          "offeredToken": "0x203A662b0BD271A6ed5a60EdFbd04bFce608FD36",
+          "demandedToken": "0x7F1f4b4b29f5058fA32CC7a97141b8D7e5ABDC2d",
+          "vault": "0x7231dbaCdFc968E07656D12389AB20De82FbfCeB",
+          "amountPerEpoch": "100000000",
+          "epochSeconds": 604800,
+          "maxBudget": "1242920",
+          "demandPerFill": "231000000000000000000",
+          "feeRecipient": "0xA4507797bb554945022923569e611B155E6aEC19",
+          "feeBps": 1,
+          "publicTrigger": false
+        },
+        "funding": {
+          "deployerReserveWei": "3100000000000000",
+          "operatorTargetWei": "420000000000000",
+          "solverTargetWei": "22840000000000000",
+          "transferFeeReserveWei": "10000000000000"
+        }
+      },
+      "dao": {
+        "chainId": 747474,
+        "dao": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+        "multisig": "0xD8ecFF1E0f277c7a641dB7278e4dbC043866Cb08",
+        "status": "check-foundry-receipts"
+      },
+      "installation": {
+        "budget": "0xe7ba934a1935F9f0C5caF1Be47B92e02A2b4B66B",
+        "chainId": 747474,
+        "dao": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+        "demandedToken": "0x7F1f4b4b29f5058fA32CC7a97141b8D7e5ABDC2d",
+        "installationMode": "direct-setup",
+        "offeredToken": "0x203A662b0BD271A6ed5a60EdFbd04bFce608FD36",
+        "openFillAction": "0xf320a5eA75793BBF7493a8DA55Ac57f7c7d9f36A",
+        "plugin": "0x86fD1A2a387CF0BBf5a22a00f2Cad77Bb6C43F85",
+        "registry": "0x23432C7b339F12754C45951346Be8c28049f6440",
+        "setup": "0x1568B7497dc08Cc932C60451CAB7356266343382",
+        "status": "prepared-check-foundry-receipts-and-execute-proposal",
+        "trustedController": "0x28c7BAf803244a06813FaDb88f69f50104D8110C"
+      },
+      "solver": {
+        "chainId": 747474,
+        "dao": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+        "plugin": "0x86fD1A2a387CF0BBf5a22a00f2Cad77Bb6C43F85",
+        "signerAddress": "0xA4507797bb554945022923569e611B155E6aEC19",
+        "solver": "0xf0a265846b0c637fd1e970541D4290BB2F9DF6F7"
+      },
+      "permissions": [
+        {
+          "where": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+          "who": "0xd59D2bEF6465cC71efEc40afd2D72901470Dd835",
+          "permissionId": "0x815fe80e4b37c8582a3b773d1d7071f983eacfd56b5965db654f3087c25ada33",
+          "condition": null,
+          "permission": "ROOT_PERMISSION",
+          "expected": false
+        },
+        {
+          "where": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+          "who": "0xfD4dBD760e253b7ee0CE81d47946DAdd2531F1fC",
+          "permissionId": "0x815fe80e4b37c8582a3b773d1d7071f983eacfd56b5965db654f3087c25ada33",
+          "condition": null,
+          "permission": "ROOT_PERMISSION",
+          "expected": false
+        },
+        {
+          "where": "0xfD4dBD760e253b7ee0CE81d47946DAdd2531F1fC",
+          "who": "0xd59D2bEF6465cC71efEc40afd2D72901470Dd835",
+          "permissionId": "0xf796b89427c6552c1ac705d833bfb7909f8eb5ce502c1db97f85fabc6ad83548",
+          "condition": null,
+          "permission": "APPLY_INSTALLATION_PERMISSION",
+          "expected": false
+        },
+        {
+          "where": "0xD8ecFF1E0f277c7a641dB7278e4dbC043866Cb08",
+          "who": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+          "permissionId": "0xb1750e46d35a0069c8465b8643e7838d2149a842a2db8ee233d9835590040cad",
+          "condition": "0x0000000000000000000000000000000000000002",
+          "permission": "UPDATE_MULTISIG_SETTINGS_PERMISSION",
+          "expected": true
+        },
+        {
+          "where": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+          "who": "0xD8ecFF1E0f277c7a641dB7278e4dbC043866Cb08",
+          "permissionId": "0xbf04b4486c9663d805744005c3da000eda93de6e3308a4a7a812eb565327b78d",
+          "condition": "0x0000000000000000000000000000000000000002",
+          "permission": "EXECUTE_PERMISSION",
+          "expected": true
+        },
+        {
+          "where": "0xD8ecFF1E0f277c7a641dB7278e4dbC043866Cb08",
+          "who": "0xFFfFfFffFFfffFFfFFfFFFFFffFFFffffFfFFFfF",
+          "permissionId": "0x8c433a4cd6b51969eca37f974940894297b9fcf4b282a213fea5cd8f85289c90",
+          "condition": "0xB3Bf43E0Bb0B2a23f7F82C16B15c3cF3881a1AEB",
+          "permission": "CREATE_PROPOSAL_PERMISSION",
+          "expected": true
+        },
+        {
+          "where": "0xD8ecFF1E0f277c7a641dB7278e4dbC043866Cb08",
+          "who": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+          "permissionId": "0x568cc693d84eb1901f8bcecba154cbdef23ca3cf67efc0a0b698528a06c660f7",
+          "condition": "0x0000000000000000000000000000000000000002",
+          "permission": "SET_TARGET_CONFIG_PERMISSION",
+          "expected": true
+        },
+        {
+          "where": "0xD8ecFF1E0f277c7a641dB7278e4dbC043866Cb08",
+          "who": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+          "permissionId": "0x4707e94b25cfce1a7c363508fbb838c35864388ad77284b248282b9746982b9b",
+          "condition": "0x0000000000000000000000000000000000000002",
+          "permission": "SET_METADATA_PERMISSION",
+          "expected": true
+        },
+        {
+          "where": "0xD8ecFF1E0f277c7a641dB7278e4dbC043866Cb08",
+          "who": "0xFFfFfFffFFfffFFfFFfFFFFFffFFFffffFfFFFfF",
+          "permissionId": "0xf281525e53675515a6ba7cc7bea8a81e649b3608423ee2d73be1752cea887889",
+          "condition": "0x0000000000000000000000000000000000000002",
+          "permission": "EXECUTE_PROPOSAL_PERMISSION",
+          "expected": true
+        },
+        {
+          "where": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+          "who": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+          "permissionId": "0x815fe80e4b37c8582a3b773d1d7071f983eacfd56b5965db654f3087c25ada33",
+          "condition": "0x0000000000000000000000000000000000000002",
+          "permission": "ROOT_PERMISSION",
+          "expected": true
+        },
+        {
+          "where": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+          "who": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+          "permissionId": "0x1f53edd44352e5d15bad2b29233baa93bcd595e09457780bc7c5445bbbe751cc",
+          "condition": "0x0000000000000000000000000000000000000002",
+          "permission": "UPGRADE_DAO_PERMISSION",
+          "expected": true
+        },
+        {
+          "where": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+          "who": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+          "permissionId": "0x06d294bc8cbad2e393408b20dd019a772661f60b8d633e56761157cb1ec85f8c",
+          "condition": "0x0000000000000000000000000000000000000002",
+          "permission": "SET_TRUSTED_FORWARDER_PERMISSION",
+          "expected": true
+        },
+        {
+          "where": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+          "who": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+          "permissionId": "0x4707e94b25cfce1a7c363508fbb838c35864388ad77284b248282b9746982b9b",
+          "condition": "0x0000000000000000000000000000000000000002",
+          "permission": "SET_METADATA_PERMISSION",
+          "expected": true
+        },
+        {
+          "where": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+          "who": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+          "permissionId": "0xfaf505be9907aa6951c2ebe5b0312f4980e14f21912ed355372103cc8bd683bc",
+          "condition": "0x0000000000000000000000000000000000000002",
+          "permission": "REGISTER_STANDARD_CALLBACK_PERMISSION",
+          "expected": true
+        },
+        {
+          "operation": 0,
+          "where": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+          "who": "0x86fD1A2a387CF0BBf5a22a00f2Cad77Bb6C43F85",
+          "condition": "0x0000000000000000000000000000000000000000",
+          "permissionId": "0xbf04b4486c9663d805744005c3da000eda93de6e3308a4a7a812eb565327b78d",
+          "permission": "EXECUTE_PERMISSION",
+          "expected": true
+        },
+        {
+          "operation": 0,
+          "where": "0x86fD1A2a387CF0BBf5a22a00f2Cad77Bb6C43F85",
+          "who": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+          "condition": "0x0000000000000000000000000000000000000000",
+          "permissionId": "0x8a9999cb5709b79cae0ec012349fac9d5e9f2586e7b32cd055879216d73aac8b",
+          "permission": "CONFIGURE_PERMISSION",
+          "expected": true
+        },
+        {
+          "operation": 0,
+          "where": "0x86fD1A2a387CF0BBf5a22a00f2Cad77Bb6C43F85",
+          "who": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+          "condition": "0x0000000000000000000000000000000000000000",
+          "permissionId": "0x595f29b9b81abb2cfafd1caa277c849a6317ded4aa7672cd5e076bacaf78ba3e",
+          "permission": "PAUSE_PERMISSION",
+          "expected": true
+        },
+        {
+          "operation": 0,
+          "where": "0x86fD1A2a387CF0BBf5a22a00f2Cad77Bb6C43F85",
+          "who": "0x28c7BAf803244a06813FaDb88f69f50104D8110C",
+          "condition": "0x0000000000000000000000000000000000000000",
+          "permissionId": "0x595f29b9b81abb2cfafd1caa277c849a6317ded4aa7672cd5e076bacaf78ba3e",
+          "permission": "PAUSE_PERMISSION",
+          "expected": true
+        },
+        {
+          "operation": 0,
+          "where": "0xe7ba934a1935F9f0C5caF1Be47B92e02A2b4B66B",
+          "who": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+          "condition": "0x0000000000000000000000000000000000000000",
+          "permissionId": "0x0496611e3d1edba6500e66fbc4f655b7cf6839fef06d696b8b577425ebfbab9e",
+          "permission": "SET_SETTINGS_PERMISSION",
+          "expected": true
+        },
+        {
+          "operation": 0,
+          "where": "0xe7ba934a1935F9f0C5caF1Be47B92e02A2b4B66B",
+          "who": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+          "condition": "0x0000000000000000000000000000000000000000",
+          "permissionId": "0xdd19ae42e640ad99f64e2791f4ba6e72641652869b17d4134025f0f12a60ff77",
+          "permission": "SYNC_PERMISSION",
+          "expected": true
+        },
+        {
+          "operation": 0,
+          "where": "0xe7ba934a1935F9f0C5caF1Be47B92e02A2b4B66B",
+          "who": "0x28c7BAf803244a06813FaDb88f69f50104D8110C",
+          "condition": "0x0000000000000000000000000000000000000000",
+          "permissionId": "0x5be95b43f6e081e0b452d26b393ee8593cbc28beae9c1e7dc261ea10e3dc10d7",
+          "permission": "CHECKPOINT_PERMISSION",
+          "expected": true
+        },
+        {
+          "operation": 0,
+          "where": "0xe7ba934a1935F9f0C5caF1Be47B92e02A2b4B66B",
+          "who": "0x28c7BAf803244a06813FaDb88f69f50104D8110C",
+          "condition": "0x0000000000000000000000000000000000000000",
+          "permissionId": "0xdd19ae42e640ad99f64e2791f4ba6e72641652869b17d4134025f0f12a60ff77",
+          "permission": "SYNC_PERMISSION",
+          "expected": true
+        },
+        {
+          "operation": 0,
+          "where": "0xf320a5eA75793BBF7493a8DA55Ac57f7c7d9f36A",
+          "who": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+          "condition": "0x0000000000000000000000000000000000000000",
+          "permissionId": "0x0496611e3d1edba6500e66fbc4f655b7cf6839fef06d696b8b577425ebfbab9e",
+          "permission": "SET_SETTINGS_PERMISSION",
+          "expected": true
+        },
+        {
+          "operation": 0,
+          "where": "0xfde772CB107650A9453b1f7beB666dFBC0CD3Ea8",
+          "who": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+          "condition": "0x0000000000000000000000000000000000000000",
+          "permissionId": "0x0496611e3d1edba6500e66fbc4f655b7cf6839fef06d696b8b577425ebfbab9e",
+          "permission": "SET_SETTINGS_PERMISSION",
+          "expected": true
+        },
+        {
+          "operation": 0,
+          "where": "0xe7ba934a1935F9f0C5caF1Be47B92e02A2b4B66B",
+          "who": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+          "condition": "0x0000000000000000000000000000000000000000",
+          "permissionId": "0x5be95b43f6e081e0b452d26b393ee8593cbc28beae9c1e7dc261ea10e3dc10d7",
+          "permission": "CHECKPOINT_PERMISSION",
+          "expected": true
+        },
+        {
+          "operation": 0,
+          "where": "0xe7ba934a1935F9f0C5caF1Be47B92e02A2b4B66B",
+          "who": "0xf320a5eA75793BBF7493a8DA55Ac57f7c7d9f36A",
+          "condition": "0x0000000000000000000000000000000000000000",
+          "permissionId": "0x5be95b43f6e081e0b452d26b393ee8593cbc28beae9c1e7dc261ea10e3dc10d7",
+          "permission": "CHECKPOINT_PERMISSION",
+          "expected": true
+        },
+        {
+          "where": "0x86fD1A2a387CF0BBf5a22a00f2Cad77Bb6C43F85",
+          "who": "0xFFfFfFffFFfffFFfFFfFFFFFffFFFffffFfFFFfF",
+          "permissionId": "0x09b36991c5cd21923c08ae950cbdd6399080875ceef7197c70718c3ef3e60e9a",
+          "condition": null,
+          "permission": "TRIGGER_PERMISSION",
+          "expected": false
+        },
+        {
+          "where": "0x86fD1A2a387CF0BBf5a22a00f2Cad77Bb6C43F85",
+          "who": "0xf0a265846b0c637fd1e970541D4290BB2F9DF6F7",
+          "permissionId": "0x09b36991c5cd21923c08ae950cbdd6399080875ceef7197c70718c3ef3e60e9a",
+          "condition": null,
+          "permission": "TRIGGER_PERMISSION",
+          "expected": true
+        }
+      ]
+    }
+  ],
+  "permissionChecks": [
+    {
+      "client": "coinage",
+      "block": "68526214",
+      "permission": "ROOT_PERMISSION",
+      "where": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+      "who": "0xcc602EA573a42eBeC290f33F49D4A87177ebB8d2",
+      "effectiveWho": "0xcc602EA573a42eBeC290f33F49D4A87177ebB8d2",
+      "expected": false,
+      "observed": "false",
+      "error": null
+    },
+    {
+      "client": "coinage",
+      "block": "68526214",
+      "permission": "ROOT_PERMISSION",
+      "where": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+      "who": "0x91a851E9Ed7F2c6d41b15F76e4a88f5A37067cC9",
+      "effectiveWho": "0x91a851E9Ed7F2c6d41b15F76e4a88f5A37067cC9",
+      "expected": false,
+      "observed": "false",
+      "error": null
+    },
+    {
+      "client": "coinage",
+      "block": "68526214",
+      "permission": "APPLY_INSTALLATION_PERMISSION",
+      "where": "0x91a851E9Ed7F2c6d41b15F76e4a88f5A37067cC9",
+      "who": "0xcc602EA573a42eBeC290f33F49D4A87177ebB8d2",
+      "effectiveWho": "0xcc602EA573a42eBeC290f33F49D4A87177ebB8d2",
+      "expected": false,
+      "observed": "false",
+      "error": null
+    },
+    {
+      "client": "coinage",
+      "block": "68526214",
+      "permission": "UPDATE_MULTISIG_SETTINGS_PERMISSION",
+      "where": "0x11e44176d7B0CC1aF777dFf3C9725e3384fdBFe4",
+      "who": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+      "effectiveWho": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "coinage",
+      "block": "68526214",
+      "permission": "EXECUTE_PERMISSION",
+      "where": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+      "who": "0x11e44176d7B0CC1aF777dFf3C9725e3384fdBFe4",
+      "effectiveWho": "0x11e44176d7B0CC1aF777dFf3C9725e3384fdBFe4",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "coinage",
+      "block": "68526214",
+      "permission": "CREATE_PROPOSAL_PERMISSION",
+      "where": "0x11e44176d7B0CC1aF777dFf3C9725e3384fdBFe4",
+      "who": "0xFFfFfFffFFfffFFfFFfFFFFFffFFFffffFfFFFfF",
+      "effectiveWho": "0x1c3cab26862b4aD85A25d7B7F5Ed394B240E6670",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "coinage",
+      "block": "68526214",
+      "permission": "SET_TARGET_CONFIG_PERMISSION",
+      "where": "0x11e44176d7B0CC1aF777dFf3C9725e3384fdBFe4",
+      "who": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+      "effectiveWho": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "coinage",
+      "block": "68526214",
+      "permission": "SET_METADATA_PERMISSION",
+      "where": "0x11e44176d7B0CC1aF777dFf3C9725e3384fdBFe4",
+      "who": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+      "effectiveWho": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "coinage",
+      "block": "68526214",
+      "permission": "EXECUTE_PROPOSAL_PERMISSION",
+      "where": "0x11e44176d7B0CC1aF777dFf3C9725e3384fdBFe4",
+      "who": "0xFFfFfFffFFfffFFfFFfFFFFFffFFFffffFfFFFfF",
+      "effectiveWho": "0xFFfFfFffFFfffFFfFFfFFFFFffFFFffffFfFFFfF",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "coinage",
+      "block": "68526214",
+      "permission": "ROOT_PERMISSION",
+      "where": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+      "who": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+      "effectiveWho": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "coinage",
+      "block": "68526214",
+      "permission": "UPGRADE_DAO_PERMISSION",
+      "where": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+      "who": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+      "effectiveWho": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "coinage",
+      "block": "68526214",
+      "permission": "SET_TRUSTED_FORWARDER_PERMISSION",
+      "where": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+      "who": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+      "effectiveWho": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "coinage",
+      "block": "68526214",
+      "permission": "SET_METADATA_PERMISSION",
+      "where": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+      "who": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+      "effectiveWho": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "coinage",
+      "block": "68526214",
+      "permission": "REGISTER_STANDARD_CALLBACK_PERMISSION",
+      "where": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+      "who": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+      "effectiveWho": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "coinage",
+      "block": "68526214",
+      "permission": "EXECUTE_PERMISSION",
+      "where": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+      "who": "0x0b875Eee12479405d5Ef65348A91Bf3E450892fA",
+      "effectiveWho": "0x0b875Eee12479405d5Ef65348A91Bf3E450892fA",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "coinage",
+      "block": "68526214",
+      "permission": "CONFIGURE_PERMISSION",
+      "where": "0x0b875Eee12479405d5Ef65348A91Bf3E450892fA",
+      "who": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+      "effectiveWho": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "coinage",
+      "block": "68526214",
+      "permission": "PAUSE_PERMISSION",
+      "where": "0x0b875Eee12479405d5Ef65348A91Bf3E450892fA",
+      "who": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+      "effectiveWho": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "coinage",
+      "block": "68526214",
+      "permission": "PAUSE_PERMISSION",
+      "where": "0x0b875Eee12479405d5Ef65348A91Bf3E450892fA",
+      "who": "0xD16cDF2a618b37eB5aDB1219BC706A739D8Bf510",
+      "effectiveWho": "0xD16cDF2a618b37eB5aDB1219BC706A739D8Bf510",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "coinage",
+      "block": "68526214",
+      "permission": "SET_SETTINGS_PERMISSION",
+      "where": "0xcbe97880CFD3c03766980f3477d3c54B4e38F204",
+      "who": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+      "effectiveWho": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "coinage",
+      "block": "68526214",
+      "permission": "SYNC_PERMISSION",
+      "where": "0xcbe97880CFD3c03766980f3477d3c54B4e38F204",
+      "who": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+      "effectiveWho": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "coinage",
+      "block": "68526214",
+      "permission": "CHECKPOINT_PERMISSION",
+      "where": "0xcbe97880CFD3c03766980f3477d3c54B4e38F204",
+      "who": "0xD16cDF2a618b37eB5aDB1219BC706A739D8Bf510",
+      "effectiveWho": "0xD16cDF2a618b37eB5aDB1219BC706A739D8Bf510",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "coinage",
+      "block": "68526214",
+      "permission": "SYNC_PERMISSION",
+      "where": "0xcbe97880CFD3c03766980f3477d3c54B4e38F204",
+      "who": "0xD16cDF2a618b37eB5aDB1219BC706A739D8Bf510",
+      "effectiveWho": "0xD16cDF2a618b37eB5aDB1219BC706A739D8Bf510",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "coinage",
+      "block": "68526214",
+      "permission": "SET_SETTINGS_PERMISSION",
+      "where": "0x6434F73618eeefb3BD94A842E2f5470389051f4E",
+      "who": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+      "effectiveWho": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "coinage",
+      "block": "68526214",
+      "permission": "SET_SETTINGS_PERMISSION",
+      "where": "0x52fE8536988E17d16DDC0fA2fa00252C49f83b74",
+      "who": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+      "effectiveWho": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "coinage",
+      "block": "68526214",
+      "permission": "CHECKPOINT_PERMISSION",
+      "where": "0xcbe97880CFD3c03766980f3477d3c54B4e38F204",
+      "who": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+      "effectiveWho": "0x00cB7d86db4057cb4D3D99DD66353C25098bF44f",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "coinage",
+      "block": "68526214",
+      "permission": "CHECKPOINT_PERMISSION",
+      "where": "0xcbe97880CFD3c03766980f3477d3c54B4e38F204",
+      "who": "0x6434F73618eeefb3BD94A842E2f5470389051f4E",
+      "effectiveWho": "0x6434F73618eeefb3BD94A842E2f5470389051f4E",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "coinage",
+      "block": "68526214",
+      "permission": "TRIGGER_PERMISSION",
+      "where": "0x0b875Eee12479405d5Ef65348A91Bf3E450892fA",
+      "who": "0xFFfFfFffFFfffFFfFFfFFFFFffFFFffffFfFFFfF",
+      "effectiveWho": "0xFFfFfFffFFfffFFfFFfFFFFFffFFFffffFfFFFfF",
+      "expected": false,
+      "observed": "false",
+      "error": null
+    },
+    {
+      "client": "coinage",
+      "block": "68526214",
+      "permission": "TRIGGER_PERMISSION",
+      "where": "0x0b875Eee12479405d5Ef65348A91Bf3E450892fA",
+      "who": "0x07B6Fa5A718545f554D97004d3B2A01104896D9E",
+      "effectiveWho": "0x07B6Fa5A718545f554D97004d3B2A01104896D9E",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "katana",
+      "block": "50152807",
+      "permission": "ROOT_PERMISSION",
+      "where": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+      "who": "0xd59D2bEF6465cC71efEc40afd2D72901470Dd835",
+      "effectiveWho": "0xd59D2bEF6465cC71efEc40afd2D72901470Dd835",
+      "expected": false,
+      "observed": "false",
+      "error": null
+    },
+    {
+      "client": "katana",
+      "block": "50152807",
+      "permission": "ROOT_PERMISSION",
+      "where": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+      "who": "0xfD4dBD760e253b7ee0CE81d47946DAdd2531F1fC",
+      "effectiveWho": "0xfD4dBD760e253b7ee0CE81d47946DAdd2531F1fC",
+      "expected": false,
+      "observed": "false",
+      "error": null
+    },
+    {
+      "client": "katana",
+      "block": "50152807",
+      "permission": "APPLY_INSTALLATION_PERMISSION",
+      "where": "0xfD4dBD760e253b7ee0CE81d47946DAdd2531F1fC",
+      "who": "0xd59D2bEF6465cC71efEc40afd2D72901470Dd835",
+      "effectiveWho": "0xd59D2bEF6465cC71efEc40afd2D72901470Dd835",
+      "expected": false,
+      "observed": "false",
+      "error": null
+    },
+    {
+      "client": "katana",
+      "block": "50152807",
+      "permission": "UPDATE_MULTISIG_SETTINGS_PERMISSION",
+      "where": "0xD8ecFF1E0f277c7a641dB7278e4dbC043866Cb08",
+      "who": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+      "effectiveWho": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "katana",
+      "block": "50152807",
+      "permission": "EXECUTE_PERMISSION",
+      "where": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+      "who": "0xD8ecFF1E0f277c7a641dB7278e4dbC043866Cb08",
+      "effectiveWho": "0xD8ecFF1E0f277c7a641dB7278e4dbC043866Cb08",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "katana",
+      "block": "50152807",
+      "permission": "CREATE_PROPOSAL_PERMISSION",
+      "where": "0xD8ecFF1E0f277c7a641dB7278e4dbC043866Cb08",
+      "who": "0xFFfFfFffFFfffFFfFFfFFFFFffFFFffffFfFFFfF",
+      "effectiveWho": "0x20227184CbE8C6A85eCe321Db5cda2823001570a",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "katana",
+      "block": "50152807",
+      "permission": "SET_TARGET_CONFIG_PERMISSION",
+      "where": "0xD8ecFF1E0f277c7a641dB7278e4dbC043866Cb08",
+      "who": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+      "effectiveWho": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "katana",
+      "block": "50152807",
+      "permission": "SET_METADATA_PERMISSION",
+      "where": "0xD8ecFF1E0f277c7a641dB7278e4dbC043866Cb08",
+      "who": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+      "effectiveWho": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "katana",
+      "block": "50152807",
+      "permission": "EXECUTE_PROPOSAL_PERMISSION",
+      "where": "0xD8ecFF1E0f277c7a641dB7278e4dbC043866Cb08",
+      "who": "0xFFfFfFffFFfffFFfFFfFFFFFffFFFffffFfFFFfF",
+      "effectiveWho": "0xFFfFfFffFFfffFFfFFfFFFFFffFFFffffFfFFFfF",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "katana",
+      "block": "50152807",
+      "permission": "ROOT_PERMISSION",
+      "where": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+      "who": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+      "effectiveWho": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "katana",
+      "block": "50152807",
+      "permission": "UPGRADE_DAO_PERMISSION",
+      "where": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+      "who": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+      "effectiveWho": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "katana",
+      "block": "50152807",
+      "permission": "SET_TRUSTED_FORWARDER_PERMISSION",
+      "where": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+      "who": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+      "effectiveWho": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "katana",
+      "block": "50152807",
+      "permission": "SET_METADATA_PERMISSION",
+      "where": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+      "who": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+      "effectiveWho": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "katana",
+      "block": "50152807",
+      "permission": "REGISTER_STANDARD_CALLBACK_PERMISSION",
+      "where": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+      "who": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+      "effectiveWho": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "katana",
+      "block": "50152807",
+      "permission": "EXECUTE_PERMISSION",
+      "where": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+      "who": "0x86fD1A2a387CF0BBf5a22a00f2Cad77Bb6C43F85",
+      "effectiveWho": "0x86fD1A2a387CF0BBf5a22a00f2Cad77Bb6C43F85",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "katana",
+      "block": "50152807",
+      "permission": "CONFIGURE_PERMISSION",
+      "where": "0x86fD1A2a387CF0BBf5a22a00f2Cad77Bb6C43F85",
+      "who": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+      "effectiveWho": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "katana",
+      "block": "50152807",
+      "permission": "PAUSE_PERMISSION",
+      "where": "0x86fD1A2a387CF0BBf5a22a00f2Cad77Bb6C43F85",
+      "who": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+      "effectiveWho": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "katana",
+      "block": "50152807",
+      "permission": "PAUSE_PERMISSION",
+      "where": "0x86fD1A2a387CF0BBf5a22a00f2Cad77Bb6C43F85",
+      "who": "0x28c7BAf803244a06813FaDb88f69f50104D8110C",
+      "effectiveWho": "0x28c7BAf803244a06813FaDb88f69f50104D8110C",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "katana",
+      "block": "50152807",
+      "permission": "SET_SETTINGS_PERMISSION",
+      "where": "0xe7ba934a1935F9f0C5caF1Be47B92e02A2b4B66B",
+      "who": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+      "effectiveWho": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "katana",
+      "block": "50152807",
+      "permission": "SYNC_PERMISSION",
+      "where": "0xe7ba934a1935F9f0C5caF1Be47B92e02A2b4B66B",
+      "who": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+      "effectiveWho": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "katana",
+      "block": "50152807",
+      "permission": "CHECKPOINT_PERMISSION",
+      "where": "0xe7ba934a1935F9f0C5caF1Be47B92e02A2b4B66B",
+      "who": "0x28c7BAf803244a06813FaDb88f69f50104D8110C",
+      "effectiveWho": "0x28c7BAf803244a06813FaDb88f69f50104D8110C",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "katana",
+      "block": "50152807",
+      "permission": "SYNC_PERMISSION",
+      "where": "0xe7ba934a1935F9f0C5caF1Be47B92e02A2b4B66B",
+      "who": "0x28c7BAf803244a06813FaDb88f69f50104D8110C",
+      "effectiveWho": "0x28c7BAf803244a06813FaDb88f69f50104D8110C",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "katana",
+      "block": "50152807",
+      "permission": "SET_SETTINGS_PERMISSION",
+      "where": "0xf320a5eA75793BBF7493a8DA55Ac57f7c7d9f36A",
+      "who": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+      "effectiveWho": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "katana",
+      "block": "50152807",
+      "permission": "SET_SETTINGS_PERMISSION",
+      "where": "0xfde772CB107650A9453b1f7beB666dFBC0CD3Ea8",
+      "who": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+      "effectiveWho": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "katana",
+      "block": "50152807",
+      "permission": "CHECKPOINT_PERMISSION",
+      "where": "0xe7ba934a1935F9f0C5caF1Be47B92e02A2b4B66B",
+      "who": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+      "effectiveWho": "0x9a98F3Fa9270be4Ef45b225ccD8d99f864513396",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "katana",
+      "block": "50152807",
+      "permission": "CHECKPOINT_PERMISSION",
+      "where": "0xe7ba934a1935F9f0C5caF1Be47B92e02A2b4B66B",
+      "who": "0xf320a5eA75793BBF7493a8DA55Ac57f7c7d9f36A",
+      "effectiveWho": "0xf320a5eA75793BBF7493a8DA55Ac57f7c7d9f36A",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    },
+    {
+      "client": "katana",
+      "block": "50152807",
+      "permission": "TRIGGER_PERMISSION",
+      "where": "0x86fD1A2a387CF0BBf5a22a00f2Cad77Bb6C43F85",
+      "who": "0xFFfFfFffFFfffFFfFFfFFFFFffFFFffffFfFFFfF",
+      "effectiveWho": "0xFFfFfFffFFfffFFfFFfFFFFFffFFFffffFfFFFfF",
+      "expected": false,
+      "observed": "false",
+      "error": null
+    },
+    {
+      "client": "katana",
+      "block": "50152807",
+      "permission": "TRIGGER_PERMISSION",
+      "where": "0x86fD1A2a387CF0BBf5a22a00f2Cad77Bb6C43F85",
+      "who": "0xf0a265846b0c637fd1e970541D4290BB2F9DF6F7",
+      "effectiveWho": "0xf0a265846b0c637fd1e970541D4290BB2F9DF6F7",
+      "expected": true,
+      "observed": "true",
+      "error": null
+    }
+  ]
+}

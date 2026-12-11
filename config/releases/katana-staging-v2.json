@@ -1,0 +1,39 @@
+{
+  "chainId": 747474,
+  "daoFactory": "0xd59D2bEF6465cC71efEc40afd2D72901470Dd835",
+  "multisigRepo": "0x5596451d7eDeA4cba96a181c5B8A31B93A62F7dF",
+  "metadataUri": "",
+  "environment": "staging",
+  "installationMode": "direct-setup",
+  "deployer": "0xfFf07e46082b80451a916362781Fec0a8445d420",
+  "coreTeamMultisig": "0x0000000000000000000000000000000000000000",
+  "aragonMultisig": "0x0000000000000000000000000000000000000000",
+  "controllerMultisig": "0x0000000000000000000000000000000000000000",
+  "feeRecipientMultisig": "0x1a1281b3302a6dF4073c0eCF1aDE1E24e9534305",
+  "aragonManagementDao": "0xb8Be55076350164C62aE0CFB69560B0f0A9B8a33",
+  "registryOperationalMultisig": "0x1a1281b3302a6dF4073c0eCF1aDE1E24e9534305",
+  "solverSigner": "0xde197dB420E8Fe5110da49778026DdA9994A6726",
+  "recipe": {
+    "kind": "donate",
+    "offeredToken": "0x203A662b0BD271A6ed5a60EdFbd04bFce608FD36",
+    "demandedToken": "0x7F1f4b4b29f5058fA32CC7a97141b8D7e5ABDC2d",
+    "vault": "0x7231dbaCdFc968E07656D12389AB20De82FbfCeB",
+    "amountPerEpoch": "33330000",
+    "epochSeconds": 86400,
+    "maxBudget": "100000000",
+    "demandPerFill": "10000000000000000000000",
+    "feeBps": 1,
+    "publicTrigger": false
+  },
+  "governanceModel": "dual-plugin",
+  "governance": {
+    "aragon": {
+      "members": [],
+      "minApprovals": 0
+    },
+    "protocol": {
+      "members": [],
+      "minApprovals": 0
+    }
+  }
+}

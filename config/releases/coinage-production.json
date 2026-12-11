@@ -1,0 +1,38 @@
+{
+  "chainId": 8453,
+  "daoFactory": "0xcc602EA573a42eBeC290f33F49D4A87177ebB8d2",
+  "multisigRepo": "0xcDC4b0BC63AEfFf3a7826A19D101406C6322A585",
+  "metadataUri": "",
+  "environment": "production",
+  "installationMode": "registered",
+  "deployer": "0x8BF049142B5BA58BE94f05b5306516E9a5E07B79",
+  "coreTeamMultisig": "0x0000000000000000000000000000000000000000",
+  "aragonMultisig": "0x0000000000000000000000000000000000000000",
+  "controllerMultisig": "0x0000000000000000000000000000000000000000",
+  "feeRecipientMultisig": "0x0000000000000000000000000000000000000000",
+  "aragonManagementDao": "0x0000000000000000000000000000000000000000",
+  "registryOperationalMultisig": "0x0000000000000000000000000000000000000000",
+  "solverSigner": "0x0000000000000000000000000000000000000000",
+  "recipe": {
+    "kind": "burn",
+    "offeredToken": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+    "demandedToken": "0xf4d7fd100b5b03e51261a2e6a673632ef2c68896",
+    "amountPerEpoch": "33330000",
+    "epochSeconds": 86400,
+    "maxBudget": "100000000",
+    "demandPerFill": "300000000000000000000000",
+    "feeBps": 1,
+    "publicTrigger": false
+  },
+  "governanceModel": "dual-plugin",
+  "governance": {
+    "aragon": {
+      "members": [],
+      "minApprovals": 0
+    },
+    "protocol": {
+      "members": [],
+      "minApprovals": 0
+    }
+  }
+}

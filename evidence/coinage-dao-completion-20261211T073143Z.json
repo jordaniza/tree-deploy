@@ -1,0 +1,22 @@
+{
+  "chainId": 8453,
+  "transactionHash": "0x965badb600c60c59ee773a9691747a1350693fff7f1e808fa0ebe6420a606bd6",
+  "status": "confirmed-success",
+  "blockNumber": 68919256,
+  "latestBlock": 68919639,
+  "dao": "0xce30D2dFB82ED96bF745E756097Dea9A8936656F",
+  "multisig": "0x4dD3AEf08F0bc25A604bC03A91f4fF631e933689",
+  "onlyListed": true,
+  "minApprovals": 1,
+  "members": [
+    "0x228EAB65250AEC5EA7073F4674A0C7e4fA335c48",
+    "0x3caDA899DA9977ceeEe5901772E032ec9Aa6319B"
+  ],
+  "deployerHasRootOrExecute": false,
+  "factoryHasRoot": false,
+  "daoHasRoot": true,
+  "multisigHasExecute": true,
+  "teamDirectExecute": "pending Capital Tree installation proposal",
+  "deployerNonce": 1,
+  "deployerBalanceWei": 9988793771670280
+}
